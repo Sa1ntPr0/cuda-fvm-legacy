@@ -1,0 +1,25 @@
+name: CUDA_FVM
+channels:
+  - conda-forge
+  - defaults
+  - nvidia
+dependencies:
+  - python=3.9
+  - numpy=1.26.0
+  - numba=0.58.1
+  - matplotlib=3.8.2
+  - PyOpenGL=3.1.6
+  - freetype=2.12.1
+  - freetype-py=2.4.0
+  - Pillow=10.1.0
+  - opencv=4.8.1
+  - ujson=5.10.0
+  - orjson=3.10.3
+  - pyrr=0.10.3
+  - cupy=11.3.0
+  - cuda-python=11.8.*
+  - scipy==1.13.1
+  - pip:
+    - glfw==2.7.0
+    - PyQt5==5.15.10
+    - PyOpenGL-accelerate==3.1.6
